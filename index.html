@@ -145,7 +145,6 @@ input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #ddd;border
 .d13{background:#fffdf5;border:2mm solid #c9a227;box-shadow:inset 0 0 0 2mm #fff,inset 0 0 0 3mm #c9a227}.d13 .college{color:#7a5c00}.d13 .dept,.d13 .subject{color:#7a5c00}.d13 .assign{color:#7a5c00;border:2px double #c9a227;padding:3mm 12mm;margin-top:7mm}.d13 .box.by h3{background:#f7e8a0}.d13 .box.to h3{background:#c9a227;color:#fff}
 .d14{background:#fff;border:1px solid #eee}.d14 .college{color:#111}.d14 .dept{color:#666;letter-spacing:2px}.d14 .assign{color:#111;font-size:28pt;letter-spacing:4px;border-bottom:3px solid #111;padding-bottom:2mm;margin-top:8mm}.d14 .subject{color:#333}.d14 .box.by h3,.d14 .box.to h3{background:#111;color:#fff}
 .d15{background:linear-gradient(180deg,#0f2a6b 0%,#0f2a6b 32%,#fff 32%)}.d15 .college{color:#fff}.d15 .address{color:#ddd}.d15 .dept{color:#ffd700}.d15 .assign{color:#0f2a6b;margin-top:18mm}.d15 .subject{color:#0f2a6b}.d15 .box.by h3{background:#0f2a6b;color:#fff}.d15 .box.to h3{background:#ffd700}
-/* ===== TM DESIGN 16 - COLOR WORKS + HIDE EMPTY ===== */
 .cover.d16{filter:none !important;--tm:#8a5a2b;--tm-bg:#fdf6e3;--tm-box:#f7ecd0}
 .cover.d16[data-theme="bw"]{--tm:#111;--tm-bg:#fff;--tm-box:#f2f2f2}
 .cover.d16[data-theme="pink"]{--tm:#d63384;--tm-bg:#fff0f6;--tm-box:#ffe3ef}
@@ -219,14 +218,16 @@ input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #ddd;border
 <label>Submission Date (জমা দেওয়ার তারিখ)</label><input id="fDate" type="date">
 <div class="tmExtra" id="tmExtra">
 <h3 style="margin:0;color:#7a2e00;border:none">TM ডিজাইনের অতিরিক্ত তথ্য (সব Optional - না দিলে লাইন গায়েব হবে)</h3>
-<p style="text-align:left;margin:4px 0 0">এই তথ্যগুলো শুধু TM ডিজাইনে দেখাবে। না দিলে ঐ ঘরটা থাকবে না।</p>
+<p style="text-align:left;margin:4px 0 0">ছাত্র + স্যারের সব তথ্য এখানে। না দিলে ঐ ঘরটা থাকবে না।</p>
 <label>Group Number - 1 (গ্রুপ নং)</label><input id="fGroup" placeholder="Ex: 01">
 <label>Group Number - 2 (গ্রুপ নং ২)</label><input id="fGroup2" placeholder="Ex: 02">
 <label>Academic Year (শিক্ষাবর্ষ)</label><input id="fAcademic" placeholder="Ex: 2024-25">
-<label>Contact No (মোবাইল - Optional)</label><input id="fContact" placeholder="Ex: 01XXXXXXXXX">
-<label>Email ID (ইমেইল - Optional)</label><input id="fEmail" placeholder="Ex: name@gmail.com">
+<label>Student Contact No (ছাত্রের মোবাইল - Optional)</label><input id="fContact" placeholder="Ex: 01XXXXXXXXX">
+<label>Student Email ID (ছাত্রের ইমেইল - Optional)</label><input id="fEmail" placeholder="Ex: name@gmail.com">
 <label>Teacher Department (শিক্ষকের বিভাগ - Optional)</label><input id="fTDept" placeholder="Ex: Department of English">
-<label>Institution (প্রতিষ্ঠান - Optional)</label><input id="fTInst" placeholder="Ex: Noakhali Government College">
+<label>Teacher Institution (শিক্ষকের প্রতিষ্ঠান - Optional)</label><input id="fTInst" placeholder="Ex: Noakhali Government College">
+<label>Teacher Contact No (স্যারের মোবাইল - Optional) - NEW</label><input id="fTContact" placeholder="Ex: 01XXXXXXXXX">
+<label>Teacher Email ID (স্যারের ইমেইল - Optional) - NEW</label><input id="fTEmail" placeholder="Ex: teacher@gmail.com">
 </div>
 <div class="design-mini"><h3>ডিজাইন - 16টি (Design - 16)</h3><div class="designs"><button class="active" onclick="setDesign(1,this)">1. Eucalyptus Pill</button><button onclick="setDesign(2,this)">2. Sage Stacked</button><button onclick="setDesign(3,this)">3. Golden Box</button><button onclick="setDesign(4,this)">4. Purple Round</button><button onclick="setDesign(5,this)">5. Blue Bar</button><button onclick="setDesign(6,this)">6. Classic</button><button onclick="setDesign(7,this)">7. Mint Floral</button><button onclick="setDesign(8,this)">8. Navy Gold</button><button onclick="setDesign(9,this)">9. SEU Small</button><button onclick="setDesign(10,this)">10. Blue Ribbon</button><button onclick="setDesign(11,this)">11. SEU Big Pill</button><button onclick="setDesign(12,this)">12. CR Photo Style</button><button onclick="setDesign(13,this)">13. Elegant Gold Frame</button><button onclick="setDesign(14,this)">14. Modern Minimal</button><button onclick="setDesign(15,this)">15. Royal Blue Premium</button><button onclick="setDesign(16,this)">16. TM - NEW</button></div><h3 style="margin-top:10px">কালার (Color)</h3><div class="colors"><button class="active" onclick="setTheme('green',this)">সবুজ-নীল (Green-Blue)</button><button onclick="setTheme('bw',this)">সাদা-কালো (White-Black)</button><button onclick="setTheme('pink',this)">গোলাপি (Pink)</button><button onclick="setTheme('red',this)">লাল (Red)</button><button onclick="setTheme('black',this)">কালো (Black)</button><button onclick="setTheme('purple',this)">বেগুনি (Purple)</button><button onclick="setTheme('orange',this)">কমলা (Orange)</button></div></div>
 <button class="btn" onclick="window.print()">Print / Save as PDF - A4 (প্রিন্ট / PDF)</button>
@@ -250,6 +251,8 @@ input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #ddd;border
 <div class="tm-row" id="rowDesig"><span class="lbl">DESIGNATION</span><span class="colon">:</span><span class="val oDesigTM"></span></div>
 <div class="tm-row" id="rowTDept"><span class="lbl">DEPARTMENT</span><span class="colon">:</span><span class="val oTDeptTM"></span></div>
 <div class="tm-row" id="rowTInst"><span class="lbl">INSTITUTION</span><span class="colon">:</span><span class="val oTInstTM"></span></div>
+<div class="tm-row" id="rowTContact"><span class="lbl">CONTACT NO</span><span class="colon">:</span><span class="val oTContactTM"></span></div>
+<div class="tm-row" id="rowTEmail"><span class="lbl">EMAIL ID</span><span class="colon">:</span><span class="val oTEmailTM"></span></div>
 </div>
 <div class="tm-box"><h3>SUBMITTED BY</h3>
 <div class="tm-row" id="rowName"><span class="lbl">NAME OF THE STUDENT</span><span class="colon">:</span><span class="val oName"></span></div>
@@ -312,29 +315,20 @@ $('fDesigCustom').addEventListener('input',updateTeacherFull);
 $('fReg').addEventListener('input',e=>{ const v=e.target.value.trim(); setAll('oReg',v,false); document.querySelectorAll('.regLine').forEach(el=>{ el.style.display=v?'table-row':'none'; }); refreshTM(); });
 $('fDate').addEventListener('change',e=>{ if(!e.target.value){ setAll('oDate','__/__/____',false); return; } const parts=e.target.value.split('-'); setAll('oDate',parts[2]+'-'+parts[1]+'-'+parts[0],false); });
 $('logoInput').addEventListener('change',e=>{ const f=e.target.files[0]; if(!f) return; const r=new FileReader(); r.onload=ev=>{ const img=$('cropImg'); img.onload=()=>{ cropNaturalW=img.naturalWidth; cropNaturalH=img.naturalHeight; $('cropWrap').style.display='block'; $('logoPreviewRow').style.display='none'; fitCropImg(); $('cropWrap').scrollIntoView({behavior:'smooth'}); }; img.src=ev.target.result; }; r.readAsDataURL(f); });
-// TM - HIDE EMPTY ROWS - Optional na dile row gayeb
 function refreshTM(){
-  const map={rowTeacher:'oTeacherTM',rowDesig:'oDesigTM',rowTDept:'oTDeptTM',rowTInst:'oTInstTM',rowName:'oName',rowRoll:'oRoll',rowGroup:'oGroupTM',rowGroup2:'oGroup2TM',rowAcademic:'oAcademicTM',rowReg:'oReg',rowContact:'oContactTM',rowEmail:'oEmailTM'};
-  // Name/Roll always show if user typed, but if empty in TM they still show placeholder? For TM we hide only Optional ones:
-  const optional=['rowTeacher','rowDesig','rowTDept','rowTInst','rowGroup','rowGroup2','rowAcademic','rowContact','rowEmail'];
-  // Reg is also optional in TM
-  optional.push('rowReg');
+  const map={rowTeacher:'oTeacherTM',rowDesig:'oDesigTM',rowTDept:'oTDeptTM',rowTInst:'oTInstTM',rowTContact:'oTContactTM',rowTEmail:'oTEmailTM',rowName:'oName',rowRoll:'oRoll',rowGroup:'oGroupTM',rowGroup2:'oGroup2TM',rowAcademic:'oAcademicTM',rowReg:'oReg',rowContact:'oContactTM',rowEmail:'oEmailTM'};
+  const optional=['rowTeacher','rowDesig','rowTDept','rowTInst','rowTContact','rowTEmail','rowGroup','rowGroup2','rowAcademic','rowContact','rowEmail','rowReg'];
   for(const rowId in map){
     const row=$(rowId); if(!row) continue;
     const valEl=document.querySelector('.'+map[rowId]);
     const val=valEl?valEl.textContent.trim():'';
-    const isEx=valEl?valEl.classList.contains('ex'):false;
     const isEmpty=!val || val==='' || val.startsWith('Ex:');
-    if(optional.includes(rowId)){
-      row.classList.toggle('hidden', isEmpty);
-    } else {
-      row.classList.remove('hidden');
-    }
+    if(optional.includes(rowId)){ row.classList.toggle('hidden', isEmpty); } else { row.classList.remove('hidden'); }
   }
 }
 function bindTM(id,cls){ $(id).addEventListener('input',e=>{ setAll(cls,e.target.value.trim(),false); refreshTM(); }); }
-bindTM('fGroup','oGroupTM'); bindTM('fGroup2','oGroup2TM'); bindTM('fAcademic','oAcademicTM'); bindTM('fContact','oContactTM'); bindTM('fEmail','oEmailTM'); bindTM('fTDept','oTDeptTM'); bindTM('fTInst','oTInstTM');
+bindTM('fGroup','oGroupTM'); bindTM('fGroup2','oGroup2TM'); bindTM('fAcademic','oAcademicTM'); bindTM('fContact','oContactTM'); bindTM('fEmail','oEmailTM'); bindTM('fTDept','oTDeptTM'); bindTM('fTInst','oTInstTM'); bindTM('fTContact','oTContactTM'); bindTM('fTEmail','oTEmailTM');
 updateTeacherVisibility(); updateClass(); updateBismillah(); updateDept(); updateTeacherFull(); refreshTM();
 </script>
 </body>
-</html>
+                                                                                                                                          </html>
