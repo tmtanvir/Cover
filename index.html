@@ -1,15 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y2PJD5G3JR"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-Y2PJD5G3JR');
-</script>
-<!-- AdSense - Fixed -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y2PJD5G3JR');</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3780092557643754" crossorigin="anonymous"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -66,13 +59,14 @@ input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #ddd;border
 .footer{max-width:900px;margin:12px auto;text-align:center;font-size:12px;color:#666}
 .footer a{color:#0f7a55;font-weight:700;text-decoration:none;margin:0 6px}
 .cover{width:210mm;height:297mm;margin:20px auto;background:#fff;position:relative;overflow:hidden;flex-shrink:0}
-.cover-inner,.seu-inner,.seu2-inner,.diag-inner,.photo-inner,.new-inner{width:100%;height:100%;display:none;flex-direction:column;align-items:center;text-align:center;position:relative;z-index:2}
+.cover-inner,.seu-inner,.seu2-inner,.diag-inner,.photo-inner,.new-inner,.tm-inner{width:100%;height:100%;display:none;flex-direction:column;align-items:center;text-align:center;position:relative;z-index:2}
 .cover.mode-classic .cover-inner{display:flex;padding:12mm 13mm 10mm}
 .cover.mode-seu .seu-inner{display:flex;padding:10mm 12mm 10mm}
 .cover.mode-seu2 .seu2-inner{display:flex;padding:0}
 .cover.mode-diag .diag-inner{display:flex;padding:0}
 .cover.mode-photo .photo-inner{display:flex;padding:10mm 14mm 10mm}
 .cover.mode-new .new-inner{display:flex;padding:12mm 14mm 10mm}
+.cover.mode-tm .tm-inner{display:flex;padding:10mm 12mm 10mm}
 .bismillahBox{font-size:10pt;color:#b08a3c;text-align:center;line-height:1.3}
 .bismillahBox small{display:block;font-size:7.5pt;color:#888;margin-top:1mm}
 .logo{display:none;width:26mm;height:26mm;margin-bottom:2mm}
@@ -151,12 +145,41 @@ input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #ddd;border
 .d13{background:#fffdf5;border:2mm solid #c9a227;box-shadow:inset 0 0 0 2mm #fff,inset 0 0 0 3mm #c9a227}.d13 .college{color:#7a5c00}.d13 .dept,.d13 .subject{color:#7a5c00}.d13 .assign{color:#7a5c00;border:2px double #c9a227;padding:3mm 12mm;margin-top:7mm}.d13 .box.by h3{background:#f7e8a0}.d13 .box.to h3{background:#c9a227;color:#fff}
 .d14{background:#fff;border:1px solid #eee}.d14 .college{color:#111}.d14 .dept{color:#666;letter-spacing:2px}.d14 .assign{color:#111;font-size:28pt;letter-spacing:4px;border-bottom:3px solid #111;padding-bottom:2mm;margin-top:8mm}.d14 .subject{color:#333}.d14 .box.by h3,.d14 .box.to h3{background:#111;color:#fff}
 .d15{background:linear-gradient(180deg,#0f2a6b 0%,#0f2a6b 32%,#fff 32%)}.d15 .college{color:#fff}.d15 .address{color:#ddd}.d15 .dept{color:#ffd700}.d15 .assign{color:#0f2a6b;margin-top:18mm}.d15 .subject{color:#0f2a6b}.d15 .box.by h3{background:#0f2a6b;color:#fff}.d15 .box.to h3{background:#ffd700}
+/* ===== TM DESIGN 16 - COLOR WORKS + HIDE EMPTY ===== */
+.cover.d16{filter:none !important;--tm:#8a5a2b;--tm-bg:#fdf6e3;--tm-box:#f7ecd0}
+.cover.d16[data-theme="bw"]{--tm:#111;--tm-bg:#fff;--tm-box:#f2f2f2}
+.cover.d16[data-theme="pink"]{--tm:#d63384;--tm-bg:#fff0f6;--tm-box:#ffe3ef}
+.cover.d16[data-theme="red"]{--tm:#c0392b;--tm-bg:#fff2f0;--tm-box:#ffe0da}
+.cover.d16[data-theme="black"]{--tm:#000;--tm-bg:#f5f5f5;--tm-box:#e8e8e8}
+.cover.d16[data-theme="purple"]{--tm:#5b2ee5;--tm-bg:#f5f0ff;--tm-box:#e8ddff}
+.cover.d16[data-theme="orange"]{--tm:#e67e22;--tm-bg:#fff6ec;--tm-box:#ffe8cc}
+.cover.d16[data-theme="green"]{--tm:#8a5a2b;--tm-bg:#fdf6e3;--tm-box:#f7ecd0}
+.tm-inner{background:var(--tm-bg) !important;border:2px solid var(--tm);box-shadow:inset 0 0 0 2mm var(--tm-bg),inset 0 0 0 2.5mm var(--tm);padding:9mm 11mm 8mm !important}
+.tm-top{font-size:7pt;color:var(--tm);letter-spacing:2px}
+.tm-dept{font-size:13pt;font-weight:900;color:var(--tm);letter-spacing:1px;margin-top:1mm}
+.tm-college{font-size:15pt;font-weight:900;color:#111;line-height:1.2;margin-top:1mm}
+.tm-line{width:100%;height:1px;background:var(--tm);margin:3mm 0}
+.tm-assignBox{width:100%;background:var(--tm-box);border-top:1px solid var(--tm);border-bottom:1px solid var(--tm);padding:4mm 3mm}
+.tm-assignBox small{font-size:9pt;font-style:italic;color:var(--tm);letter-spacing:3px}
+.tm-assignBox b{font-size:20pt;display:block;margin-top:1mm;color:#111}
+.tm-assignBox span{font-size:7pt;color:var(--tm)}
+.tm-box{width:100%;border:1px solid #d8c8a8;border-left:3px solid var(--tm);background:#fffdf5;text-align:left;padding:3mm 4mm;margin-top:5mm}
+.tm-box h3{margin:0 0 2mm;font-size:9pt;color:var(--tm);border-bottom:1px solid #e8dcc0;padding-bottom:1.5mm;letter-spacing:1px}
+.tm-row{display:flex;font-size:9.5pt;line-height:1.9;font-weight:700;color:#111}
+.tm-row .lbl{width:42%;white-space:nowrap}
+.tm-row .colon{width:4%}
+.tm-row .val{flex:1;border-bottom:1px dotted #999;min-height:4mm;word-break:break-word}
+.tm-row.hidden{display:none !important}
+.tm-date{width:100%;text-align:left;margin-top:6mm;border-top:1px solid var(--tm);padding-top:3mm;font-size:9.5pt;font-weight:800;color:var(--tm)}
+.tm-date span{border-bottom:1px dotted #999;padding:0 10mm}
+.tmExtra{background:#fff8e1;border:1px dashed #e6a800;border-radius:10px;padding:12px;margin-top:12px;display:none}
 .cover[data-theme="bw"]{filter:grayscale(1)}
 .cover[data-theme="pink"]{filter:hue-rotate(300deg) saturate(1.3)}
 .cover[data-theme="red"]{filter:hue-rotate(-50deg) saturate(1.4)}
 .cover[data-theme="black"]{filter:grayscale(1) contrast(1.2) brightness(.9)}
 .cover[data-theme="purple"]{filter:hue-rotate(220deg) saturate(1.2)}
 .cover[data-theme="orange"]{filter:hue-rotate(30deg) saturate(1.4)}
+.cover.d16[data-theme]{filter:none !important}
 @page{size:A4;margin:0}
 @media print{body{background:#fff;padding:0}.topnav,.hero,.adBox,.footer,.page,.form{display:none!important}.cover{margin:0;width:210mm;height:297mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 @media(max-width:600px){.cover{transform:scale(.92);transform-origin:top center}.designs{grid-template-columns:repeat(2,1fr)}}
@@ -164,7 +187,7 @@ input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #ddd;border
 </head>
 <body id="top">
 <div class="topnav"><b>NGC Cover Maker</b><div><a href="#top">Home</a> <a href="#page-about">About</a> <a href="#page-privacy">Privacy</a> <a href="#page-contact">Contact</a></div></div>
-<div class="hero"><h1>All College Assignment Cover Maker<br>Bangladesh</h1><p>মোবাইল দিয়ে ১ মিনিটে সুন্দর A4 কভার বানাও। যেকোনো কলেজ, যেকোনো ঠিকানা। সম্পূর্ণ ফ্রি।</p><span>15টি ডিজাইন | 7টি কালার | A4 Print Ready</span></div>
+<div class="hero"><h1>All College Assignment Cover Maker<br>Bangladesh</h1><p>মোবাইল দিয়ে ১ মিনিটে সুন্দর A4 কভার বানাও। যেকোনো কলেজ, যেকোনো ঠিকানা। সম্পূর্ণ ফ্রি।</p><span>16টি ডিজাইন | 7টি কালার | A4 Print Ready</span></div>
 <div class="adBox">Advertisement - Google AdSense - Top Ad</div>
 <div class="form">
 <h1>Assignment Cover - A4</h1>
@@ -194,7 +217,18 @@ input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #ddd;border
 <label>Teacher Name (শিক্ষকের নাম)</label><input id="fTeacher" placeholder="শিক্ষকের নাম">
 <label>Teacher Designation (পদবি)</label><select id="fDesig"><option value="">— পদবি দিতে চাই না —</option><option>LECTURER</option><option>Assistant Professor</option><option>Associate Professor</option><option>Professor</option><option>Department Head</option><option>Principal</option><option>Vice Principal</option><option value="__custom__">নিজে লিখুন (Custom)</option></select><input id="fDesigCustom" placeholder="নিজের পদবি লিখুন" style="display:none">
 <label>Submission Date (জমা দেওয়ার তারিখ)</label><input id="fDate" type="date">
-<div class="design-mini"><h3>ডিজাইন - 15টি (Design - 15)</h3><div class="designs"><button class="active" onclick="setDesign(1,this)">1. Eucalyptus Pill</button><button onclick="setDesign(2,this)">2. Sage Stacked</button><button onclick="setDesign(3,this)">3. Golden Box</button><button onclick="setDesign(4,this)">4. Purple Round</button><button onclick="setDesign(5,this)">5. Blue Bar</button><button onclick="setDesign(6,this)">6. Classic</button><button onclick="setDesign(7,this)">7. Mint Floral</button><button onclick="setDesign(8,this)">8. Navy Gold</button><button onclick="setDesign(9,this)">9. SEU Small</button><button onclick="setDesign(10,this)">10. Blue Ribbon</button><button onclick="setDesign(11,this)">11. SEU Big Pill</button><button onclick="setDesign(12,this)">12. CR Photo Style</button><button onclick="setDesign(13,this)">13. Elegant Gold Frame - NEW</button><button onclick="setDesign(14,this)">14. Modern Minimal - NEW</button><button onclick="setDesign(15,this)">15. Royal Blue Premium - NEW</button></div><h3 style="margin-top:10px">কালার (Color)</h3><div class="colors"><button class="active" onclick="setTheme('green',this)">সবুজ-নীল (Green-Blue)</button><button onclick="setTheme('bw',this)">সাদা-কালো (White-Black)</button><button onclick="setTheme('pink',this)">গোলাপি (Pink)</button><button onclick="setTheme('red',this)">লাল (Red)</button><button onclick="setTheme('black',this)">কালো (Black)</button><button onclick="setTheme('purple',this)">বেগুনি (Purple)</button><button onclick="setTheme('orange',this)">কমলা (Orange)</button></div></div>
+<div class="tmExtra" id="tmExtra">
+<h3 style="margin:0;color:#7a2e00;border:none">TM ডিজাইনের অতিরিক্ত তথ্য (সব Optional - না দিলে লাইন গায়েব হবে)</h3>
+<p style="text-align:left;margin:4px 0 0">এই তথ্যগুলো শুধু TM ডিজাইনে দেখাবে। না দিলে ঐ ঘরটা থাকবে না।</p>
+<label>Group Number - 1 (গ্রুপ নং)</label><input id="fGroup" placeholder="Ex: 01">
+<label>Group Number - 2 (গ্রুপ নং ২)</label><input id="fGroup2" placeholder="Ex: 02">
+<label>Academic Year (শিক্ষাবর্ষ)</label><input id="fAcademic" placeholder="Ex: 2024-25">
+<label>Contact No (মোবাইল - Optional)</label><input id="fContact" placeholder="Ex: 01XXXXXXXXX">
+<label>Email ID (ইমেইল - Optional)</label><input id="fEmail" placeholder="Ex: name@gmail.com">
+<label>Teacher Department (শিক্ষকের বিভাগ - Optional)</label><input id="fTDept" placeholder="Ex: Department of English">
+<label>Institution (প্রতিষ্ঠান - Optional)</label><input id="fTInst" placeholder="Ex: Noakhali Government College">
+</div>
+<div class="design-mini"><h3>ডিজাইন - 16টি (Design - 16)</h3><div class="designs"><button class="active" onclick="setDesign(1,this)">1. Eucalyptus Pill</button><button onclick="setDesign(2,this)">2. Sage Stacked</button><button onclick="setDesign(3,this)">3. Golden Box</button><button onclick="setDesign(4,this)">4. Purple Round</button><button onclick="setDesign(5,this)">5. Blue Bar</button><button onclick="setDesign(6,this)">6. Classic</button><button onclick="setDesign(7,this)">7. Mint Floral</button><button onclick="setDesign(8,this)">8. Navy Gold</button><button onclick="setDesign(9,this)">9. SEU Small</button><button onclick="setDesign(10,this)">10. Blue Ribbon</button><button onclick="setDesign(11,this)">11. SEU Big Pill</button><button onclick="setDesign(12,this)">12. CR Photo Style</button><button onclick="setDesign(13,this)">13. Elegant Gold Frame</button><button onclick="setDesign(14,this)">14. Modern Minimal</button><button onclick="setDesign(15,this)">15. Royal Blue Premium</button><button onclick="setDesign(16,this)">16. TM - NEW</button></div><h3 style="margin-top:10px">কালার (Color)</h3><div class="colors"><button class="active" onclick="setTheme('green',this)">সবুজ-নীল (Green-Blue)</button><button onclick="setTheme('bw',this)">সাদা-কালো (White-Black)</button><button onclick="setTheme('pink',this)">গোলাপি (Pink)</button><button onclick="setTheme('red',this)">লাল (Red)</button><button onclick="setTheme('black',this)">কালো (Black)</button><button onclick="setTheme('purple',this)">বেগুনি (Purple)</button><button onclick="setTheme('orange',this)">কমলা (Orange)</button></div></div>
 <button class="btn" onclick="window.print()">Print / Save as PDF - A4 (প্রিন্ট / PDF)</button>
 </div>
 <div class="adBox">Advertisement - Google AdSense - Bottom Ad</div>
@@ -205,6 +239,30 @@ input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #ddd;border
 <div class="diag-inner"><div class="bismillahBox" style="margin-top:3mm">بسم الله الرحمن الرحيم<small>In the Name of Allah, the Most Gracious, the Most Merciful</small></div><div class="diag-ribbon"><span class="oCollege">Noakhali Government College</span></div><div class="diag-mid"><div class="diag-title"><span>University</span>Assignment Title</div><div class="diag-year">Year <span class="oSession ex">Ex: 25-26</span></div><div class="diag-line"></div><div style="font-size:11pt">Major: <span class="oSubject ex">Ex: Introduction to Islamic Dawah</span></div></div><div class="diag-bottom"><p>Academic Year: <span class="oSession ex">Ex: 25-26</span><br>Department Name: <span class="oTDept">Department of Islamic Studies</span><br>Student Name: <span class="oName ex">Ex: TM</span> | Roll No. <span class="oRoll ex">Ex: 1762</span><span class="regLine"> | Reg No. <span class="oReg">1234567890</span></span><br>Class: <span class="oClass ex">Ex: B.A. (HONOURS)</span> | College: <span class="oCollege">Noakhali Government College</span><br>Subject/Course Name: <span class="oSubject ex">Ex: Introduction to Islamic Dawah</span><br>Date of Submission: <span class="oDate">__/__/____</span></p></div></div>
 <div class="photo-inner"><div class="photo-border"></div><div class="bismillahBox">بسم الله الرحمن الرحيم<small>In the Name of Allah, the Most Gracious, the Most Merciful</small></div><div class="logo logoAll" style="margin-top:3mm"><img class="logoImg"></div><div class="photo-college oCollege">NOAKHALI GOVERNMENT COLLEGE</div><div class="photo-dept oDept">DEPARTMENT OF ISLAMIC STUDIES</div><div class="photo-assign">ASSIGNMENT</div><div class="photo-subject">Subject: <span class="oSubject ex">Ex: Introduction to Islamic Dawah</span></div><div class="photo-table"><h3>SUBMITTED BY</h3><table><tr><td>Name</td><td>: <span class="oName ex">Ex: TM</span></td></tr><tr><td>Roll</td><td>: <span class="oRoll ex">Ex: 1762</span></td></tr><tr><td>Session</td><td>: <span class="oSession ex">Ex: 25-26</span></td></tr><tr><td>Class</td><td>: <span class="oClass ex">Ex: B.A. (HONOURS)</span></td></tr><tr><td>College</td><td>: <span class="oCollege">Noakhali Government College</span></td></tr><tr><td>Address</td><td>: <span class="oAddress">Maijdee, Noakhali-3800</span></td></tr><tr class="regLine"><td>Reg No</td><td>: <span class="oReg">1234567890</span></td></tr></table></div><div class="photo-table" id="photoTo" style="display:none;margin-top:4mm"><h3>SUBMITTED TO</h3><table><tr><td>Name</td><td>: <span class="oTeacherFull"></span></td></tr><tr><td>Dept.</td><td>: <span class="oTDept">Department of Islamic Studies</span></td></tr></table></div><div class="photo-bottom"><div><div class="d"><span class="oDate">__/__/____</span></div><div style="margin-top:1mm">Date of Submission</div></div><div><div class="s">Signature of Teacher</div></div></div></div>
 <div class="new-inner"><div class="bismillahBox">بسم الله الرحمن الرحيم<small>In the Name of Allah, the Most Gracious, the Most Merciful</small></div><div class="logo logoAll" style="margin-top:4mm"><img class="logoImg"></div><div class="college oCollege">Noakhali Government College</div><div class="address oAddress">Maijdee, Noakhali-3800</div><div class="dept oDept">DEPARTMENT OF ISLAMIC STUDIES</div><div class="line"></div><div class="assign">ASSIGNMENT</div><div class="subject">SUBJECT:- <i class="oSubject ex">Ex: Introduction to Islamic Dawah</i></div><div class="two single" id="newTwo"><div class="box by"><h3>SUBMITTED BY:-</h3><p><span class="oName ex">Ex: TM</span><br>ROLL NO: <span class="oRoll ex">Ex: 1762</span><br><span class="regLine">REG NO: <span class="oReg">1234567890</span><br></span>SESSION: <span class="oSession ex">Ex: 25-26</span><br>CLASS: <span class="oClass ex">Ex: B.A. (HONOURS)</span><br>COLLEGE: <span class="oCollege">Noakhali Government College</span></p></div><div class="box to" id="newTo" style="display:none"><h3>SUBMITTED TO :</h3><p><span class="oTeacherFull"></span><br><span class="oTDept">Department of Islamic Studies</span><br>Noakhali Government College</p></div></div><div class="date">Date of Submission:- <span class="oDate">__/__/____</span></div><div class="sign-area"><div class="sign">Signature</div><div></div></div><div class="bottom-line"></div></div>
+<div class="tm-inner">
+<div class="tm-top">❀ &nbsp;—&nbsp; ❀ &nbsp;—&nbsp; ❀</div>
+<div class="tm-dept oDept">DEPARTMENT OF ENGLISH</div>
+<div class="tm-college"><span class="oCollege">NOAKHALI GOVERNMENT COLLEGE, NOAKHALI</span></div>
+<div class="tm-line"></div>
+<div class="tm-assignBox"><small>ASSIGNMENT ON</small><b class="oSubject">Introduction To Poetry</b><span>❀ &nbsp;✦&nbsp; ❀</span></div>
+<div class="tm-box"><h3>SUBMITTED TO</h3>
+<div class="tm-row" id="rowTeacher"><span class="lbl">NAME OF THE TEACHER</span><span class="colon">:</span><span class="val oTeacherTM"></span></div>
+<div class="tm-row" id="rowDesig"><span class="lbl">DESIGNATION</span><span class="colon">:</span><span class="val oDesigTM"></span></div>
+<div class="tm-row" id="rowTDept"><span class="lbl">DEPARTMENT</span><span class="colon">:</span><span class="val oTDeptTM"></span></div>
+<div class="tm-row" id="rowTInst"><span class="lbl">INSTITUTION</span><span class="colon">:</span><span class="val oTInstTM"></span></div>
+</div>
+<div class="tm-box"><h3>SUBMITTED BY</h3>
+<div class="tm-row" id="rowName"><span class="lbl">NAME OF THE STUDENT</span><span class="colon">:</span><span class="val oName"></span></div>
+<div class="tm-row" id="rowRoll"><span class="lbl">CLASS ROLL NO</span><span class="colon">:</span><span class="val oRoll"></span></div>
+<div class="tm-row" id="rowGroup"><span class="lbl">GROUP NUMBER</span><span class="colon">:</span><span class="val oGroupTM"></span></div>
+<div class="tm-row" id="rowGroup2"><span class="lbl">GROUP NUMBER</span><span class="colon">:</span><span class="val oGroup2TM"></span></div>
+<div class="tm-row" id="rowAcademic"><span class="lbl">ACADEMIC YEAR</span><span class="colon">:</span><span class="val oAcademicTM"></span></div>
+<div class="tm-row" id="rowReg"><span class="lbl">NU REG. NUMBER</span><span class="colon">:</span><span class="val oReg"></span></div>
+<div class="tm-row" id="rowContact"><span class="lbl">CONTACT NO</span><span class="colon">:</span><span class="val oContactTM"></span></div>
+<div class="tm-row" id="rowEmail"><span class="lbl">EMAIL ID</span><span class="colon">:</span><span class="val oEmailTM"></span></div>
+</div>
+<div class="tm-date">DATE OF SUBMISSION: &nbsp;<span class="oDate">__/__/____</span> <span style="float:right;border:none">❀ ❀</span></div>
+</div>
 <div class="credit">Design By:- <b>T M . MD Tanvirul Islam Rabbi</b></div>
 </div>
 <div class="page" id="page-about"><h2>About Us (আমাদের সম্পর্কে)</h2><p>This website is a free Assignment Cover Maker for students of all colleges in Bangladesh.</p><p>Students can create a beautiful A4 assignment cover in 1 minute using their mobile phone, without going to a computer shop. They can change college name, college address, department, subject, name, roll, session and download as PDF for printing.</p><p><b>আমাদের লক্ষ্য (Our Goal):</b> সারা বাংলাদেশের শিক্ষার্থীদের সময় ও টাকা বাঁচানো। দোকানে টাকা দিয়ে কভার বানানোর দরকার নাই, এখন ঘরে বসেই ফ্রিতে বানাও।</p><p>This website was created by <b>MD Tanvirul Islam Rabbi</b>, Student of The Department of Islamic Studies, Noakhali Government College.</p><div class="thanksBox"><h3 style="margin:0;color:#0f3d2e">Special Thanks</h3><p>This project was helped and encouraged by <b>Nusrat Sultana Mili</b>, Student of The Department of English, Noakhali Government College. Her support and encouragement made this website possible.</p></div></div>
@@ -225,10 +283,10 @@ cropBox.addEventListener('pointermove',e=>{ if(!isDragging) return; cropX=startC
 cropBox.addEventListener('pointerup',()=>{ isDragging=false; });
 function applyCrop(){ const canvas=document.createElement('canvas'); const out=600; canvas.width=out; canvas.height=out; const ctx=canvas.getContext('2d'); if(cropShape=='circle'){ ctx.beginPath(); ctx.arc(out/2,out/2,out/2,0,Math.PI*2); ctx.clip(); } const scale=out/280; ctx.drawImage($('cropImg'), cropX*scale, cropY*scale, cropImgW*scale, cropImgH*scale); currentLogoData=canvas.toDataURL('image/png'); $('logoFinalPreview').src=currentLogoData; $('logoFinalPreview').classList.toggle('circle',cropShape=='circle'); $('logoPreviewRow').style.display='flex'; $('cropWrap').style.display='none'; document.querySelectorAll('.logoImg').forEach(im=>im.src=currentLogoData); document.querySelectorAll('.logoAll').forEach(l=>{ l.style.display='block'; l.style.borderRadius=cropShape=='circle'?'50%':'0'; l.style.overflow='hidden'; }); document.querySelectorAll('.logoImg').forEach(im=>{ im.style.transform='none'; im.style.objectPosition='center'; }); }
 function removeLogo(){ $('logoInput').value=''; currentLogoData=''; $('cropWrap').style.display='none'; $('logoPreviewRow').style.display='none'; document.querySelectorAll('.logoAll').forEach(l=>l.style.display='none'); }
-function setDesign(n,btn){ let mode='mode-classic'; if(n==9) mode='mode-seu'; if(n==11) mode='mode-seu2'; if(n==10) mode='mode-diag'; if(n==12) mode='mode-photo'; if(n>=13) mode='mode-new'; $('cover').className='cover d'+n+' '+mode; $('cover').setAttribute('data-theme',curTheme); document.querySelectorAll('.designs button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); }
+function setDesign(n,btn){ let mode='mode-classic'; if(n==9) mode='mode-seu'; if(n==11) mode='mode-seu2'; if(n==10) mode='mode-diag'; if(n==12) mode='mode-photo'; if(n>=13 && n!==16) mode='mode-new'; if(n==16) mode='mode-tm'; $('cover').className='cover d'+n+' '+mode; $('cover').setAttribute('data-theme',curTheme); document.querySelectorAll('.designs button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); $('tmExtra').style.display=(n==16?'block':'none'); if(n==16){ $('tmExtra').scrollIntoView({behavior:'smooth',block:'start'}); } refreshTM(); }
 function setTheme(t,btn){ curTheme=t; $('cover').setAttribute('data-theme',t); document.querySelectorAll('.colors button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); }
 function setAll(cls,txt,isEx){ document.querySelectorAll('.'+cls).forEach(el=>{ el.textContent=txt; el.classList.toggle('ex',!!isEx); }); }
-function bindEx(inputId,cls,exText,formatter){ $(inputId).addEventListener('input',e=>{ const v=e.target.value.trim(); if(!v) setAll(cls,exText,true); else setAll(cls,formatter?formatter(v):v,false); if(inputId=='fTeacher') updateTeacherFull(); }); }
+function bindEx(inputId,cls,exText,formatter){ $(inputId).addEventListener('input',e=>{ const v=e.target.value.trim(); if(!v) setAll(cls,exText,true); else setAll(cls,formatter?formatter(v):v,false); if(inputId=='fTeacher') updateTeacherFull(); refreshTM(); }); }
 bindEx('fCollege','oCollege','Noakhali Government College',v=>v.toUpperCase());
 bindEx('fAddress','oAddress','Maijdee, Noakhali-3800');
 bindEx('fSubject','oSubject','Ex: Introduction to Islamic Dawah');
@@ -247,14 +305,36 @@ function updateClass(){ const v=getClass(); if(!v){ setAll('oClass','Ex: B.A. (H
 $('fClass').addEventListener('change',e=>{ $('fClassCustom').style.display=(e.target.value=='__custom__')?'block':'none'; if(e.target.value!='__custom__') updateClass(); });
 $('fClassCustom').addEventListener('input',updateClass);
 function getDesig(){ if($('fDesig').value=='__custom__') return $('fDesigCustom').value.trim(); return $('fDesig').value.trim(); }
-function updateTeacherFull(){ const name=$('fTeacher').value.trim(); const desig=getDesig(); let txt=''; if(!name){ txt=''; } else if(desig){ txt=name+' ('+desig+')'; } else{ txt=name; } setAll('oTeacherFull',txt,false); updateTeacherVisibility(); }
+function updateTeacherFull(){ const name=$('fTeacher').value.trim(); const desig=getDesig(); let txt=''; if(!name){ txt=''; } else if(desig){ txt=name+' ('+desig+')'; } else{ txt=name; } setAll('oTeacherFull',txt,false); setAll('oTeacherTM',name,false); setAll('oDesigTM',desig,false); updateTeacherVisibility(); refreshTM(); }
 $('fTeacher').addEventListener('input',updateTeacherFull);
 $('fDesig').addEventListener('change',e=>{ $('fDesigCustom').style.display=(e.target.value=='__custom__')?'block':'none'; updateTeacherFull(); });
 $('fDesigCustom').addEventListener('input',updateTeacherFull);
-$('fReg').addEventListener('input',e=>{ const v=e.target.value.trim(); setAll('oReg',v,false); document.querySelectorAll('.regLine').forEach(el=>{ el.style.display=v?'table-row':'none'; }); });
+$('fReg').addEventListener('input',e=>{ const v=e.target.value.trim(); setAll('oReg',v,false); document.querySelectorAll('.regLine').forEach(el=>{ el.style.display=v?'table-row':'none'; }); refreshTM(); });
 $('fDate').addEventListener('change',e=>{ if(!e.target.value){ setAll('oDate','__/__/____',false); return; } const parts=e.target.value.split('-'); setAll('oDate',parts[2]+'-'+parts[1]+'-'+parts[0],false); });
 $('logoInput').addEventListener('change',e=>{ const f=e.target.files[0]; if(!f) return; const r=new FileReader(); r.onload=ev=>{ const img=$('cropImg'); img.onload=()=>{ cropNaturalW=img.naturalWidth; cropNaturalH=img.naturalHeight; $('cropWrap').style.display='block'; $('logoPreviewRow').style.display='none'; fitCropImg(); $('cropWrap').scrollIntoView({behavior:'smooth'}); }; img.src=ev.target.result; }; r.readAsDataURL(f); });
-updateTeacherVisibility(); updateClass(); updateBismillah(); updateDept();
+// TM - HIDE EMPTY ROWS - Optional na dile row gayeb
+function refreshTM(){
+  const map={rowTeacher:'oTeacherTM',rowDesig:'oDesigTM',rowTDept:'oTDeptTM',rowTInst:'oTInstTM',rowName:'oName',rowRoll:'oRoll',rowGroup:'oGroupTM',rowGroup2:'oGroup2TM',rowAcademic:'oAcademicTM',rowReg:'oReg',rowContact:'oContactTM',rowEmail:'oEmailTM'};
+  // Name/Roll always show if user typed, but if empty in TM they still show placeholder? For TM we hide only Optional ones:
+  const optional=['rowTeacher','rowDesig','rowTDept','rowTInst','rowGroup','rowGroup2','rowAcademic','rowContact','rowEmail'];
+  // Reg is also optional in TM
+  optional.push('rowReg');
+  for(const rowId in map){
+    const row=$(rowId); if(!row) continue;
+    const valEl=document.querySelector('.'+map[rowId]);
+    const val=valEl?valEl.textContent.trim():'';
+    const isEx=valEl?valEl.classList.contains('ex'):false;
+    const isEmpty=!val || val==='' || val.startsWith('Ex:');
+    if(optional.includes(rowId)){
+      row.classList.toggle('hidden', isEmpty);
+    } else {
+      row.classList.remove('hidden');
+    }
+  }
+}
+function bindTM(id,cls){ $(id).addEventListener('input',e=>{ setAll(cls,e.target.value.trim(),false); refreshTM(); }); }
+bindTM('fGroup','oGroupTM'); bindTM('fGroup2','oGroup2TM'); bindTM('fAcademic','oAcademicTM'); bindTM('fContact','oContactTM'); bindTM('fEmail','oEmailTM'); bindTM('fTDept','oTDeptTM'); bindTM('fTInst','oTInstTM');
+updateTeacherVisibility(); updateClass(); updateBismillah(); updateDept(); updateTeacherFull(); refreshTM();
 </script>
 </body>
-  </html>
+</html>
